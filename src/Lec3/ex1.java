@@ -1,0 +1,13 @@
+package Lec3;
+
+import java.util.Scanner;
+
+public class ex1 {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter an int number: ");
+        int number = scanner.nextInt();
+        System.out.println(number);
+    }
+}
